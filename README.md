@@ -24,6 +24,7 @@ isAVowel("a")
 
 isAVowel("x")
 // => false
+// testing
 ```
 
 To run the specs follow these commands:
